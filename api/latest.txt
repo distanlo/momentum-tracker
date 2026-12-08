@@ -1,4 +1,4 @@
-ETF Momentum Rankings  (as of 2026-12-04)
+ETF Momentum Rankings  (as of 2026-12-07)
 Lower rank = stronger momentum.  Tiers: 1-10 strong | 11-25 good | 26-75 neutral | 76+ weak
 
 Ticker   Current  1MoAgo  6WkAgo  2MoAgo  Tier    
@@ -7,91 +7,91 @@ BNO            1       2       3       3  strong
 USO            2       3       2       2  strong  
 UGA            3       1       1       1  strong  
 ARKG           4       5       5       8  strong  
-XLE            5       8      10      10  strong  
-XHS            6      21      23      19  strong  
-HACK           7      10      13      27  strong  
-XOP            8       7       8      12  strong  
-IHE            9      18      14      15  strong  
+XLE            5       8      10      11  strong  
+XHS            6      20      21      19  strong  
+HACK           7       9      19      25  strong  
+IHE            8      17      13      17  strong  
+XOP            9       6      11      12  strong  
 SMH           10       4       4       4  strong  
-IBB           11      19      18      16  good    
-XLV           12      30      32      33  good    
-XBI           13      12      11       7  good    
-XLB           14      34      38      34  good    
-XLP           15      46      57      51  good    
-XSD           16       6       6      11  good    
-CANE          17      17      34      55  good    
-XPH           18      22      16      13  good    
-MOO           19      32      35      30  good    
-OIH           20      13       7       5  good    
-XTL           21      11      12      14  good    
-KRE           22      33      30      32  good    
-CPER          23      20      21      21  good    
-REZ           24      52      50      42  good    
-DBB           25      28      27      24  good    
-PEJ           26      47      58      56  neutral 
-XLK           27      14      17      20  neutral 
-SKYY          28      26      28      35  neutral 
-KBE           29      39      37      36  neutral 
-PICK          30      15      15       9  neutral 
-VNQ           31      60      60      53  neutral 
-IYT           32      42      42      41  neutral 
-XLF           33      58      56      54  neutral 
-SOYB          34      29      25      23  neutral 
-XRT           35      57      70      63  neutral 
-KCE           36      49      47      48  neutral 
-COPX          37       9       9       6  neutral 
-XHE           38      48      45      39  neutral 
-IFRA          39      45      54      43  neutral 
-XSW           40      56      62      68  neutral 
-JETS          41      36      39      45  neutral 
-GDX           42      24      24      26  neutral 
-XLI           43      43      43      46  neutral 
-MSOS          44      50      36      75  neutral 
-WEAT          45      37      26      22  neutral 
-PAVE          46      40      40      38  neutral 
-SIL           47      16      19      17  neutral 
-DBA           48      44      46      47  neutral 
-XLU           49      71      78      66  neutral 
-IAI           50      61      48      49  neutral 
-IYC           51      72      75      74  neutral 
-GDXJ          52      23      22      25  neutral 
-ITA           53      69      61      59  neutral 
-XLY           54      73      74      73  neutral 
-ROBO          55      27      31      37  neutral 
-XITK          56      41      52      61  neutral 
-WOOD          57      67      64      64  neutral 
-XHB           58      75      77      77  neutral 
-LIT           59      31      29      28  neutral 
-GLD           60      59      59      52  neutral 
-ITB           61      80      83      83  neutral 
-ICLN          62      62      55      40  neutral 
-CORN          63      51      41      44  neutral 
-ESPO          64      79      84      85  neutral 
-IHI           65      85      87      82  neutral 
-NERD          66      83      88      86  neutral 
-DRIV          67      38      33      31  neutral 
-HERO          68      82      85      84  neutral 
-VOX           69      53      53      62  neutral 
-XAR           70      74      63      60  neutral 
-TAN           71      77      72      57  neutral 
-IGV           72      68      73      79  neutral 
-PPLT          73      54      51      50  neutral 
-XLC           74      64      65      71  neutral 
-SLV           75      25      20      18  neutral 
-XME           76      35      44      29  weak    
-HAIL          77      65      68      69  weak    
-MJ            78      86      86      89  weak    
-ARKK          79      55      49      76  weak    
-ARKW          80      63      66      80  weak    
-BETZ          81      87      89      81  weak    
-BOTZ          82      70      71      72  weak    
-IDRV          83      78      76      67  weak    
-ARKF          84      81      81      88  weak    
-BLOK          85      76      69      78  weak    
-REMX          86      66      67      58  weak    
-PALL          87      88      82      65  weak    
-URA           88      84      80      70  weak    
-UNG           89      89      79      87  weak    
+IBB           11      22      18      18  good    
+XBI           12      13       8       7  good    
+XLV           13      31      31      35  good    
+XSD           14       7       6      10  good    
+XLB           15      29      39      36  good    
+XPH           16      18      15      13  good    
+OIH           17      12       9       5  good    
+XLP           18      38      52      53  good    
+XTL           19      11      12      15  good    
+CANE          20      19      36      52  good    
+MOO           21      27      37      29  good    
+KRE           22      30      28      33  good    
+REZ           23      50      48      46  good    
+CPER          24      21      22      22  good    
+XLK           25      15      16      20  good    
+PICK          26      16      14       9  neutral 
+DBB           27      28      27      26  neutral 
+PEJ           28      45      57      56  neutral 
+KBE           29      36      33      37  neutral 
+SKYY          30      25      29      32  neutral 
+VNQ           31      57      60      54  neutral 
+SOYB          32      32      25      27  neutral 
+MSOS          33      62      44      77  neutral 
+GDX           34      24      24      23  neutral 
+XLF           35      53      53      55  neutral 
+IYT           36      39      38      42  neutral 
+COPX          37      10       7       6  neutral 
+IFRA          38      46      54      47  neutral 
+XLI           39      41      43      48  neutral 
+PAVE          40      40      40      40  neutral 
+KCE           41      49      49      49  neutral 
+XSW           42      56      64      67  neutral 
+SIL           43      14      17      14  neutral 
+JETS          44      44      34      43  neutral 
+XHE           45      47      41      39  neutral 
+WEAT          46      37      26      24  neutral 
+XRT           47      55      65      63  neutral 
+GDXJ          48      23      23      21  neutral 
+ITA           49      66      61      59  neutral 
+XLU           50      70      78      69  neutral 
+DBA           51      43      46      45  neutral 
+IAI           52      60      51      50  neutral 
+IYC           53      71      74      74  neutral 
+ROBO          54      33      32      34  neutral 
+XITK          55      42      56      61  neutral 
+XLY           56      74      73      72  neutral 
+ICLN          57      68      50      41  neutral 
+LIT           58      35      30      28  neutral 
+XAR           59      69      67      64  neutral 
+WOOD          60      64      63      62  neutral 
+GLD           61      58      58      51  neutral 
+CORN          62      52      42      44  neutral 
+XHB           63      75      76      76  neutral 
+TAN           64      85      72      58  neutral 
+ITB           65      76      80      82  neutral 
+DRIV          66      48      35      31  neutral 
+ESPO          67      78      83      85  neutral 
+NERD          68      82      87      86  neutral 
+XME           69      34      45      30  neutral 
+HERO          70      81      85      84  neutral 
+PPLT          71      54      47      38  neutral 
+MJ            72      89      88      89  neutral 
+ARKK          73      59      59      75  neutral 
+VOX           74      51      55      60  neutral 
+HAIL          75      73      66      68  neutral 
+IHI           76      83      86      83  weak    
+XLC           77      61      62      70  weak    
+ARKW          78      63      69      79  weak    
+IGV           79      65      75      80  weak    
+SLV           80      26      20      16  weak    
+BOTZ          81      72      70      71  weak    
+ARKF          82      80      84      87  weak    
+IDRV          83      77      77      66  weak    
+BETZ          84      84      89      81  weak    
+BLOK          85      79      71      78  weak    
+REMX          86      67      68      57  weak    
+URA           87      86      82      73  weak    
+PALL          88      88      79      65  weak    
+UNG           89      87      81      88  weak    
 LOOP          90      90      90      90  weak    
 BAL            -       -       -       -  N/A     
 BJK            -       -       -       -  N/A     
@@ -102,98 +102,98 @@ XWEB           -       -       -       -  N/A
 
 --- 10-Day Rank History ---
 
-Ticker   11-19 11-20 11-23 11-24 11-25 11-27 12-01 12-02 12-03 12-04
+Ticker   11-20 11-23 11-24 11-25 11-27 12-01 12-02 12-03 12-04 12-07
 --------------------------------------------------------------------
 BNO          1     1     1     1     1     1     1     1     1     1
 USO          2     2     2     2     2     2     2     2     2     2
 UGA          3     3     3     3     3     3     3     3     3     3
 ARKG         4     4     4     4     4     4     4     4     4     4
-XLE          6     6     8     8     6     6     5     5     5     5
-XHS         10    12    14    16    17    14    11    12     7     6
-HACK         9     8     6     6     8     7     8     8     6     7
-XOP          7     7     7     9     9     8     6     6     9     8
-IHE         16    19    18    20    20    16    13    13    10     9
-SMH          5     5     5     5     5     5     7     7     8    10
-IBB         19    21    20    19    19    17    15    15    13    11
-XLV         26    30    28    30    29    26    19    19    15    12
-XBI         14    15    16    15    14    15    14    11    12    13
-XLB         25    24    21    21    24    22    16    20    16    14
-XLP         27    33    35    32    30    32    25    25     -    15
-XSD          8     9     9     7     7     9     9     9    11    16
-CANE        18    18    25    23    22    21    20    29    27    17
-XPH         23    25    23    24    25    23    23    16    19    18
-MOO         30    27    30    34    36    35    30    30    25    19
-OIH         12    10    10    10    10    10    10    10    18    20
-XTL         13    11    11    11    11    11    12    14    14    21
-KRE         22    23    24    25    28    27    24    23    21    22
-CPER        24    20    17    17    16    19    18    21    24    23
-REZ         46    49    49    53    58    48    41    42    31    24
-DBB         32    29    26    22    23    25    26    26    29    25
-PEJ         34    34    36    33    33    31    32    34    23    26
-XLK         15    14    12    12    12    12    17    17    17    27
-SKYY        17    13    13    13    13    13    21    22    20    28
-KBE         28    28    29    31    34    30    27    28    28    29
-PICK        21    22    19    18    18    20    22    24    26    30
-VNQ         49    53    54    54    56    44    40    41    34    31
-IYT         31    32    33    28    31    34    29    32    30    32
-XLF         45    48    48    46    46    42    38    39    36    33
-SOYB        38    37    38    40    39    39    39    40    42    34
-XRT         35    39    47    41    54    46    45    44    41    35
-KCE         44    43    42    45    42    40    36    37    35    36
-COPX        20    16    15    14    15    18    28    31    32    37
-XHE         36    38    50    55    57    45    49    46    33    38
-IFRA        37    42    40    39    40    38    34    35    40    39
-XSW         29    26    22    26    27    29    35    36    38    40
-JETS        42    47    52    48    52    50    44    49    43    41
-GDX         50    50    44    51    44    58    63    63    49    42
-XLI         43    44    39    38    37    37    33    33    39    43
-MSOS        11    17    31    29    21    24    42    18    22    44
-WEAT        51    54    56    52    51    49    46    47    48    45
-PAVE        39    40    37    36    38    33    31    27    37    46
-SIL         41    36    34    37    35    56    68    68    52    47
-DBA         47    46    45    42    45    43    47    50    50    48
-XLU         67    73    68    68    68    61    54    53    54    49
-IAI         52    56    55    56    53    55    50    48    45    50
-IYC         60    60    63    62    65    60    56    56    51    51
-GDXJ        56    55    51    57    50    62    71    74    56    52
-ITA         63    64    59    60    59    51    43    43    46    53
-XLY         59    59    61    61    61    59    55    55    53    54
-ROBO        33    31    27    27    26    28    37    38    44    55
-XITK        40    35    32    35    32    36    48    45    47    56
-WOOD        65    65    69    64    71    69    62    62    62    57
-XHB         64    69    75    72    75    71    60    65    59    58
-LIT         75    72    60    59    60    64    65    61    61    59
-GLD         70    75    71    71    69    68    69    69    69    60
-ITB         69    74    78    76    78    76    67    72    68    61
-ICLN        68    66    72    70    70    70    64    60    55    62
-CORN        66    67    65    65    66    66    61    66    63    63
-ESPO        78    78    77    78    77    78    76    76    74    64
-IHI         82    82    83    84    85    79    73    75    71    65
-NERD        80    81    79    81    80    80    80    78    77    66
-DRIV        58    57    58    50    48    52    57    57    58    67
-HERO        81    80    80    80    82    81    81    80    78    68
-VOX         61    61    70    73    73    73    72    71    73    69
-XAR         73    71    62    63    62    57    51    51    60    70
-TAN         84    83    81    79    83    82    75    73    66    71
-IGV         57    52    46    47    47    54    58    59    64    72
-PPLT        62    62    64    66    63    72    79    82    79    73
-XLC         72    77    76    77    76    77    74    77    76    74
-SLV         54    58    57    58    55    65    78    84    80    75
-XME         55    51    53    44    43    47    52    54    67    76
-HAIL        71    63    66    67    67    63    66    64    72    77
-MJ          79    79    82    82    79    83    82    67    70    78
-ARKK        48    41    41    43    41    41    53    52    57    79
-ARKW        53    45    43    49    49    53    59    58    65    80
-BETZ        83    84    85    86    86    85    83    83    82    81
-BOTZ        74    68    67    69    64    67    70    70    75    82
-IDRV        85    85    86    85    84    86    85    85    83    83
-ARKF        76    70    73    74    74    74    77    81    81    84
-BLOK        77    76    74    75    72    75    84    79    84    85
-REMX        88    88    87    87    87    87    87    87    86    86
-PALL        87    87    88    88    88    88    88    88    87    87
-URA         86    86    84    83    81    84    86    86    85    88
-UNG         89    89    89    89    89    89    89    89    88    89
-LOOP        90    90    90    90    90    90    90    90    89    90
+XLE          6     8     8     6     6     5     5     5     5     5
+XHS         12    14    16    17    14    11    12     7     6     6
+HACK         8     6     6     8     7     8     8     6     7     7
+IHE         19    18    20    20    16    13    13    10     9     8
+XOP          7     7     9     9     8     6     6     9     8     9
+SMH          5     5     5     5     5     7     7     8    10    10
+IBB         21    20    19    19    17    15    15    13    11    11
+XBI         15    16    15    14    15    14    11    12    13    12
+XLV         30    28    30    29    26    19    19    15    12    13
+XSD          9     9     7     7     9     9     9    11    16    14
+XLB         24    21    21    24    22    16    20    16    14    15
+XPH         25    23    24    25    23    23    16    19    18    16
+OIH         10    10    10    10    10    10    10    18    20    17
+XLP         33    35    32    30    32    25    25     -    15    18
+XTL         11    11    11    11    11    12    14    14    21    19
+CANE        18    25    23    22    21    20    29    27    17    20
+MOO         27    30    34    36    35    30    30    25    19    21
+KRE         23    24    25    28    27    24    23    21    22    22
+REZ         49    49    53    58    48    41    42    31    24    23
+CPER        20    17    17    16    19    18    21    24    23    24
+XLK         14    12    12    12    12    17    17    17    27    25
+PICK        22    19    18    18    20    22    24    26    30    26
+DBB         29    26    22    23    25    26    26    29    25    27
+PEJ         34    36    33    33    31    32    34    23    26    28
+KBE         28    29    31    34    30    27    28    28    29    29
+SKYY        13    13    13    13    13    21    22    20    28    30
+VNQ         53    54    54    56    44    40    41    34    31    31
+SOYB        37    38    40    39    39    39    40    42    34    32
+MSOS        17    31    29    21    24    42    18    22    44    33
+GDX         50    44    51    44    58    63    63    49    42    34
+XLF         48    48    46    46    42    38    39    36    33    35
+IYT         32    33    28    31    34    29    32    30    32    36
+COPX        16    15    14    15    18    28    31    32    37    37
+IFRA        42    40    39    40    38    34    35    40    39    38
+XLI         44    39    38    37    37    33    33    39    43    39
+PAVE        40    37    36    38    33    31    27    37    46    40
+KCE         43    42    45    42    40    36    37    35    36    41
+XSW         26    22    26    27    29    35    36    38    40    42
+SIL         36    34    37    35    56    68    68    52    47    43
+JETS        47    52    48    52    50    44    49    43    41    44
+XHE         38    50    55    57    45    49    46    33    38    45
+WEAT        54    56    52    51    49    46    47    48    45    46
+XRT         39    47    41    54    46    45    44    41    35    47
+GDXJ        55    51    57    50    62    71    74    56    52    48
+ITA         64    59    60    59    51    43    43    46    53    49
+XLU         73    68    68    68    61    54    53    54    49    50
+DBA         46    45    42    45    43    47    50    50    48    51
+IAI         56    55    56    53    55    50    48    45    50    52
+IYC         60    63    62    65    60    56    56    51    51    53
+ROBO        31    27    27    26    28    37    38    44    55    54
+XITK        35    32    35    32    36    48    45    47    56    55
+XLY         59    61    61    61    59    55    55    53    54    56
+ICLN        66    72    70    70    70    64    60    55    62    57
+LIT         72    60    59    60    64    65    61    61    59    58
+XAR         71    62    63    62    57    51    51    60    70    59
+WOOD        65    69    64    71    69    62    62    62    57    60
+GLD         75    71    71    69    68    69    69    69    60    61
+CORN        67    65    65    66    66    61    66    63    63    62
+XHB         69    75    72    75    71    60    65    59    58    63
+TAN         83    81    79    83    82    75    73    66    71    64
+ITB         74    78    76    78    76    67    72    68    61    65
+DRIV        57    58    50    48    52    57    57    58    67    66
+ESPO        78    77    78    77    78    76    76    74    64    67
+NERD        81    79    81    80    80    80    78    77    66    68
+XME         51    53    44    43    47    52    54    67    76    69
+HERO        80    80    80    82    81    81    80    78    68    70
+PPLT        62    64    66    63    72    79    82    79    73    71
+MJ          79    82    82    79    83    82    67    70    78    72
+ARKK        41    41    43    41    41    53    52    57    79    73
+VOX         61    70    73    73    73    72    71    73    69    74
+HAIL        63    66    67    67    63    66    64    72    77    75
+IHI         82    83    84    85    79    73    75    71    65    76
+XLC         77    76    77    76    77    74    77    76    74    77
+ARKW        45    43    49    49    53    59    58    65    80    78
+IGV         52    46    47    47    54    58    59    64    72    79
+SLV         58    57    58    55    65    78    84    80    75    80
+BOTZ        68    67    69    64    67    70    70    75    82    81
+ARKF        70    73    74    74    74    77    81    81    84    82
+IDRV        85    86    85    84    86    85    85    83    83    83
+BETZ        84    85    86    86    85    83    83    82    81    84
+BLOK        76    74    75    72    75    84    79    84    85    85
+REMX        88    87    87    87    87    87    87    86    86    86
+URA         86    84    83    81    84    86    86    85    88    87
+PALL        87    88    88    88    88    88    88    87    87    88
+UNG         89    89    89    89    89    89    89    88    89    89
+LOOP        90    90    90    90    90    90    90    89    90    90
 BAL          -     -     -     -     -     -     -     -     -     -
 BJK          -     -     -     -     -     -     -     -     -     -
 COW          -     -     -     -     -     -     -     -     -     -
